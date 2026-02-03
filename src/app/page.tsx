@@ -5,7 +5,8 @@ import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card'
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table'
 import { Badge } from '@/components/ui/badge'
-import { Sparkles, Upload, Download, TrendingUp, Users, CheckCircle2, Target } from 'lucide-react'
+import Link from 'next/link'
+import { Sparkles, Upload, Download, TrendingUp, Users, CheckCircle2, Target, Search } from 'lucide-react'
 import { UserMenu } from '@/components/user-menu'
 import { LeadDetailsSheet } from '@/components/lead-details-sheet'
 
@@ -113,6 +114,10 @@ export default function Dashboard() {
             <Button variant="ghost" size="sm" className="text-muted-foreground hover:text-white" onClick={() => window.location.href = '/upload'}>
               <Upload className="size-4 mr-2" />
               Upload CSV
+            </Button>
+            <Button variant="ghost" size="sm" className="text-muted-foreground hover:text-white" onClick={() => window.location.href = '/search'}>
+              <Search className="size-4 mr-2" />
+              Search Graph
             </Button>
             <Button variant="ghost" size="sm" className="text-muted-foreground hover:text-white" onClick={() => window.location.href = '/icp'}>
               <Target className="size-4 mr-2" />
