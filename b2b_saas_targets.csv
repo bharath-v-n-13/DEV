@@ -1,0 +1,51 @@
+company_name,website,industry,employee_count,revenue
+Klaviyo,klaviyo.com,Marketing Automation,1001-5000,$500M+
+Gong,gong.io,Revenue Intelligence,1001-5000,$100M-$500M
+Drift,drift.com,Coordinate Marketing,501-1000,$50M-$100M
+Attentive,attentive.com,SMS Marketing,1001-5000,$100M-$500M
+Outreach,outreach.io,Sales Execution,1001-5000,$100M-$500M
+Salesloft,salesloft.com,Sales Engagement,1001-5000,$100M-$500M
+6sense,6sense.com,Account Engagement,1001-5000,$100M-$500M
+Demandbase,demandbase.com,ABM Software,501-1000,$100M-$500M
+Clari,clari.com,Revenue Operations,501-1000,$100M-$500M
+Dialpad,dialpad.com,Business Communications,1001-5000,$100M-$500M
+Intercom,intercom.com,Customer Service,1001-5000,$100M-$500M
+Amplitude,amplitude.com,Product Analytics,501-1000,$100M-$500M
+Braze,braze.com,Customer Engagement,1001-5000,$100M-$500M
+Pendo,pendo.io,Product Adoption,501-1000,$100M-$500M
+Heap,heap.io,Digital Insights,201-500, $50M-$100M
+Highspot,highspot.com,Sales Enablement,1001-5000,$100M-$500M
+Seismic,seismic.com,Sales Enablement,1001-5000,$100M-$500M
+Postman,postman.com,API Platform,501-1000,$50M-$100M
+ClickUp,clickup.com,Productivity,501-1000,$50M-$100M
+Monday.com,monday.com,Work OS,1001-5000,$500M+
+Asana,asana.com,Work Management,1001-5000,$500M+
+Airtable,airtable.com,Low Code Database,501-1000,$100M-$500M
+Notion,notion.so,Connected Workspace,201-500,$50M-$100M
+Figma,figma.com,Collaborative Design,501-1000,$100M-$500M
+Miro,miro.com,Online Whiteboard,1001-5000,$100M-$500M
+Canva,canva.com,Visual Communications,1001-5000,$1B+
+Loom,loom.com,Video Messaging,201-500,$10M-$50M
+Zapier,zapier.com,Automation,501-1000,$100M-$500M
+Webflow,webflow.com,Web Design,201-500,$50M-$100M
+Typeform,typeform.com,Online Forms,201-500,$50M-$100M
+Calendly,calendly.com,Scheduling,201-500,$50M-$100M
+Docusign,docusign.com,eSignature,5001-10000,$1B+
+Box,box.com,Cloud Content Management,1001-5000,$500M+
+Dropbox,dropbox.com,Cloud Storage,1001-5000,$1B+
+Slack,slack.com,Business Communication,1001-5000,$1B+
+Zoom,zoom.us,Video Conferencing,5001-10000,$1B+
+RingCentral,ringcentral.com,Cloud Communications,1001-5000,$1B+
+Twilio,twilio.com,Customer Engagement,5001-10000,$1B+
+Okta,okta.com,Identity Management,1001-5000,$1B+
+Auth0,auth0.com,Authentication,501-1000,$100M-$500M
+Datadog,datadoghq.com,Monitoring,1001-5000,$1B+
+New Relic,newrelic.com,Observability,1001-5000,$500M+
+Splunk,splunk.com,Data-to-Everything,5001-10000,$1B+
+Snowflake,snowflake.com,Data Cloud,1001-5000,$1B+
+MongoDB,mongodb.com,Developer Data Platform,1001-5000,$1B+
+Redis,redis.com,Real-time Data,201-500,$50M-$100M
+HashiCorp,hashicorp.com,Cloud Infrastructure,1001-5000,$100M-$500M
+GitLab,gitlab.com,DevSecOps,1001-5000,$100M-$500M
+GitHub,github.com,AI-powered Developer Platform,1001-5000,$500M+
+Atlassian,atlassian.com,Team Collaboration,5001-10000,$1B+
