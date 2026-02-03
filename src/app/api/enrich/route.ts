@@ -86,7 +86,6 @@ export async function POST(req: NextRequest) {
                     if (!genAI) throw new Error("No AI Client")
 
                     // A. Generate Vector Embedding for Knowledge Graph
-                    // We embed the Company Name + Website to find semantic matches in our database
                     let embedding: number[] = []
                     try {
                         const embedModel = genAI.getGenerativeModel({ model: "text-embedding-004" })
@@ -101,7 +100,7 @@ export async function POST(req: NextRequest) {
                     if (embedding.length > 0) {
                         const { data: lookalikes } = await supabase.rpc('match_accounts', {
                             query_embedding: embedding,
-                            match_threshold: 0.65, // slightly lower threshold for variety
+                            match_threshold: 0.65,
                             match_count: 3
                         })
                         if (lookalikes && lookalikes.length > 0) {
@@ -111,9 +110,9 @@ export async function POST(req: NextRequest) {
                     }
 
                     // C. Generate Generative Analysis
-                    // Use specific version and temp 0 for deterministic results
+                    // Use stable gemini-pro and temp 0 for deterministic results
                     const model = genAI.getGenerativeModel({
-                        model: "gemini-1.5-flash-001",
+                        model: "gemini-pro",
                         generationConfig: {
                             temperature: 0.0,
                             maxOutputTokens: 1000,
@@ -165,7 +164,6 @@ export async function POST(req: NextRequest) {
                     analysis = JSON.parse(text)
 
                     // D. Save to Knowledge Graph (Self-Learning)
-                    // We save this enriched account back to the DB with its embedding so it can be found later
                     if (embedding.length > 0) {
                         await supabase.from('accounts').upsert({
                             company_name: p.company_name,
@@ -175,7 +173,7 @@ export async function POST(req: NextRequest) {
                             icp_match_reason: analysis.fit_reason,
                             executive_summary: analysis.executive_summary,
                             embedding: embedding
-                        })
+                        }, { onConflict: 'company_name' as any })
                     }
 
                 } catch (error) {

@@ -92,13 +92,12 @@ export async function POST(req: NextRequest) {
         }
 
         // ---------------------------------------------------------
-        // AI SYNTHESIS - SAFE WRAPPED
+        // AI SYNTHESIS - SAFE WRAPPED with STABLE MODEL
         // ---------------------------------------------------------
         let answer = ""
         try {
-            // Updated to 'gemini-1.5-flash-001' which is usually more stable/addressable than alias
-            // Or fallback to 'gemini-pro' if needed.
-            const synthesisModel = genAI.getGenerativeModel({ model: "gemini-1.5-flash-001" })
+            // Use stable model 'gemini-pro' to prevent 404s
+            const synthesisModel = genAI.getGenerativeModel({ model: "gemini-pro" })
 
             const topContext = finalResults.slice(0, 5)
             const contextText = topContext.map((a: any) =>
