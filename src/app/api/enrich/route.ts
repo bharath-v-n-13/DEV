@@ -111,7 +111,14 @@ export async function POST(req: NextRequest) {
                     }
 
                     // C. Generate Generative Analysis
-                    const model = genAI.getGenerativeModel({ model: "gemini-1.5-flash" })
+                    // Use specific version and temp 0 for deterministic results
+                    const model = genAI.getGenerativeModel({
+                        model: "gemini-1.5-flash-001",
+                        generationConfig: {
+                            temperature: 0.0,
+                            maxOutputTokens: 1000,
+                        }
+                    })
 
                     const richContext = p.raw_data ? `
             ADDITIONAL CRM INTELLIGENCE:

@@ -67,19 +67,21 @@ export function NetworkGraph({ companyName, score, lookalikes = [], signals = []
             {/* 3. Lookalike Nodes */}
             {lookalikes[0] && (
                 <div className="absolute left-[10%] top-[30%] z-10 flex flex-col items-center gap-1 animate-in slide-in-from-left-4 duration-700 delay-100">
-                    <div className="size-10 rounded-full bg-white/10 border border-white/20 flex items-center justify-center hover:bg-white/20 transition-colors cursor-pointer">
-                        <Building2 className="size-5 text-muted-foreground" />
+                    <span className="text-[8px] uppercase font-bold tracking-wider text-red-500/80 bg-red-950/30 px-1 rounded border border-red-500/20">Competitor</span>
+                    <div className="size-10 rounded-full bg-red-900/20 border border-red-500/30 flex items-center justify-center hover:bg-red-900/40 transition-colors cursor-pointer shadow-[0_0_10px_rgba(239,68,68,0.2)]">
+                        <Building2 className="size-5 text-red-400" />
                     </div>
-                    <span className="text-[10px] text-muted-foreground max-w-[80px] text-center">{lookalikes[0]}</span>
+                    <span className="text-[10px] text-red-200/80 max-w-[80px] text-center font-medium">{lookalikes[0]}</span>
                 </div>
             )}
 
             {lookalikes[1] && (
                 <div className="absolute right-[10%] top-[30%] z-10 flex flex-col items-center gap-1 animate-in slide-in-from-right-4 duration-700 delay-150">
-                    <div className="size-10 rounded-full bg-white/10 border border-white/20 flex items-center justify-center hover:bg-white/20 transition-colors cursor-pointer">
-                        <Building2 className="size-5 text-muted-foreground" />
+                    <span className="text-[8px] uppercase font-bold tracking-wider text-red-500/80 bg-red-950/30 px-1 rounded border border-red-500/20">Competitor</span>
+                    <div className="size-10 rounded-full bg-red-900/20 border border-red-500/30 flex items-center justify-center hover:bg-red-900/40 transition-colors cursor-pointer shadow-[0_0_10px_rgba(239,68,68,0.2)]">
+                        <Building2 className="size-5 text-red-400" />
                     </div>
-                    <span className="text-[10px] text-muted-foreground max-w-[80px] text-center">{lookalikes[1]}</span>
+                    <span className="text-[10px] text-red-200/80 max-w-[80px] text-center font-medium">{lookalikes[1]}</span>
                 </div>
             )}
 
