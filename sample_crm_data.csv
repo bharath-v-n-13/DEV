@@ -1,0 +1,21 @@
+CustomerID,Company,Industry,Region,Spend,Products,Date
+C001,Pfizer,Pharmaceuticals,North America,"5,000,000","PCR Machines; Centrifuges; Reagents",2023-01-15
+C002,Moderna,Biotech,North America,"3,200,000","RNA Sequencing Kits; Freezers",2023-02-20
+C003,Novartis,Pharmaceuticals,Europe,"4,500,000","Lab Automation; Spectrometers",2023-03-10
+C004,BioNTech,Biotech,Europe,"2,800,000","Sequencing; Cell Culture Media",2023-01-05
+C005,Broad Institute,Research,North America,"1,200,000","Genomics Kits; Pipettes",2023-04-12
+C006,Genentech,Biotech,North America,"6,000,000","Antibody Production; Bioreactors",2023-05-30
+C007,Thermo Fisher Internal,Research,North America,"500,000","Internal Testing Supplies",2023-06-01
+C008,GSK,Pharmaceuticals,Europe,"3,900,000","Vaccine Development Kits",2023-02-15
+C009,Amgen,Biotech,North America,"4,100,000","Protein Analysis; Mass Spec",2023-03-22
+C010,AstraZeneca,Pharmaceuticals,Europe,"5,200,000","Clinical Trial Supplies; Storage",2023-01-20
+C011,Vertex,Biotech,North America,"2,500,000","Cystic Fibrosis Research Kits",2023-04-05
+C012,Regeneron,Biotech,North America,"3,000,000","Monoclonal Antibody Kits",2023-05-10
+C013,Sanofi,Pharmaceuticals,Europe,"4,000,000","Diabetes Research; Insulin Pens",2023-02-28
+C014,Merck,Pharmaceuticals,North America,"4,800,000","Keytruda Production Supplies",2023-03-15
+C015,Gilead,Biotech,North America,"3,500,000","Antiviral Research; HIV Kits",2023-01-10
+C016,Biogen,Biotech,North America,"2,200,000","Neurology Research; MRI contrast",2023-06-12
+C017,AbbVie,Pharmaceuticals,North America,"4,600,000","Immunology; Humira production",2023-02-05
+C018,Roche,Pharmaceuticals,Europe,"5,500,000","Diagnostics; Oncology Drugs",2023-03-01
+C019,Johnson & Johnson,Pharmaceuticals,North America,"6,500,000","Medical Devices; Consumer Health",2023-04-20
+C020,Bristol Myers Squibb,Pharmaceuticals,North America,"4,300,000","Hematology; Oncology",2023-05-15

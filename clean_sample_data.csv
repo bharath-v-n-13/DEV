@@ -1,0 +1,21 @@
+CustomerID,Company,Industry,Region,Spend,Products,Date
+C001,Pfizer,Pharmaceuticals,North America,"50,00,000",PCR Machines; Lab Equipment,15-01-2023
+C002,Moderna,Biotechnology,Europe,"32,00,000",Reagents; Vials; mRNA Kits,20-02-2023
+C003,AstraZeneca,Pharmaceuticals,Asia Pacific,"41,00,000",Centrifuges; Storage Units,10-03-2023
+C004,Gilead Sciences,Biotechnology,North America,"28,00,000",Antiviral Compounds; Lab Services,22-01-2023
+C005,Johnson & Johnson,Medical Devices,North America,"65,00,000",Surgical Instruments; Analyzers,05-04-2023
+C006,Roche,Pharmaceuticals,Europe,"59,00,000",Diagnostics; Assays,14-02-2023
+C007,Novartis,Pharmaceuticals,Europe,"47,00,000",Gene Therapy Kits; Cell Cultures,30-03-2023
+C008,Merck & Co,Pharmaceuticals,North America,"52,00,000",Vaccine Development Kits,12-05-2023
+C009,Sanofi,Pharmaceuticals,Europe,"38,00,000",Insulin Production Units,18-04-2023
+C010,Amgen,Biotechnology,North America,"30,00,000",Protein Analysis Tools,05-01-2023
+C011,GSK,Pharmaceuticals,United Kingdom,"40,00,000",Respiratory Lab Equipment,22-03-2023
+C012,Bristol Myers Squibb,Pharmaceuticals,North America,"45,00,000",Oncology Screening Arrays,28-02-2023
+C013,Thermo Fisher Scientific,Life Sciences,North America,"12,00,000",Calibration Standards (Internal),10-01-2023
+C014,AbbVie,Pharmaceuticals,North America,"51,00,000",Immunology Research Kits,11-04-2023
+C015,Novo Nordisk,Pharmaceuticals,Europe,"39,00,000",Diabetes Care Research Tools,15-03-2023
+C016,Bayer,Life Sciences,Europe,"35,00,000",Crop Science Analyzers,01-05-2023
+C017,Eli Lilly,Pharmaceuticals,North America,"42,00,000",Neuroscience Assays,10-02-2023
+C018,Boehringer Ingelheim,Pharmaceuticals,Europe,"29,00,000",Veterinary Lab Equipment,22-04-2023
+C019,Takeda,Pharmaceuticals,Asia Pacific,"36,00,000",Gastroenterology Research Units,05-03-2023
+C020,Regeneron,Biotechnology,North America,"34,00,000",Monoclonal Antibody Kits,18-01-2023

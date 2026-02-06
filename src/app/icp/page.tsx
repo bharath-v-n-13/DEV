@@ -29,14 +29,35 @@ export default function ICPBuilder() {
 
     const generateProfile = async () => {
         setIsLoading(true)
-        // Simulate AI Generation for now - in future connect to an API
-        setTimeout(() => {
+        setNotification(null)
+
+        try {
+            const res = await fetch('/api/generate-icp', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    name: icpData.name,
+                    industries: icpData.target_industries,
+                    size: icpData.company_size_range,
+                    revenue: icpData.revenue_range,
+                    characteristics: icpData.key_characteristics
+                })
+            })
+
+            const data = await res.json()
+
+            if (!res.ok) throw new Error(data.error || 'Failed to generate')
+
             setIcpData(prev => ({
                 ...prev,
-                description: `Ideal customers are ${prev.company_size_range} employee companies in ${prev.target_industries} sectors generating ${prev.revenue_range}. They are typically experiencing high growth and actively hiring. Decision makers are VPs of Sales or Revenue Operations looking to optimize funnel efficiency.`
+                description: data.description
             }))
+        } catch (err: any) {
+            console.error(err)
+            setNotification({ type: 'error', message: 'AI Generation Failed: ' + err.message })
+        } finally {
             setIsLoading(false)
-        }, 1500)
+        }
     }
 
     const saveProfile = async () => {

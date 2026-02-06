@@ -15,10 +15,10 @@ envContent.split('\n').forEach(line => {
 async function listModels() {
     const apiKey = env['GEMINI_API_KEY']
     try {
-        // We can't list models easily with this SDK version if not exposed, lets just try a few popular ones.
-        const candidates = ["gemini-1.5-flash", "gemini-1.5-flash-latest", "gemini-pro", "gemini-1.0-pro", "gemini-2.0-flash"]
+        // Models from src/app/api/analyze-crm/route.ts
+        const candidates = ["gemini-2.0-flash", "gemini-2.0-flash-lite-001", "gemini-1.5-flash", "gemini-pro"]
 
-        console.log("Testing models...")
+        console.log("Testing models from application route...")
         const genAI = new GoogleGenerativeAI(apiKey)
 
         for (const m of candidates) {
@@ -26,10 +26,10 @@ async function listModels() {
                 process.stdout.write(`Testing ${m}... `)
                 const model = genAI.getGenerativeModel({ model: m })
                 const result = await model.generateContent("Hi")
-                const response = await result.response
+                await result.response
                 console.log("OK")
             } catch (e: any) {
-                console.log("FAIL")
+                console.log(`FAIL: ${e.message}`)
             }
         }
     } catch (e) { console.error(e) }

@@ -111,13 +111,14 @@ export default function Dashboard() {
             <span className="font-bold text-xl tracking-tight">LeadProfiler<span className="text-primary">.ai</span></span>
           </div>
           <div className="flex items-center gap-4">
-            <Button variant="ghost" size="sm" className="text-muted-foreground hover:text-white" onClick={() => window.location.href = '/upload'}>
-              <Upload className="size-4 mr-2" />
-              Upload CSV
-            </Button>
+
             <Button variant="ghost" size="sm" className="text-muted-foreground hover:text-white" onClick={() => window.location.href = '/search'}>
               <Search className="size-4 mr-2" />
               Search Graph
+            </Button>
+            <Button variant="ghost" size="sm" className="text-muted-foreground hover:text-white" onClick={() => window.location.href = '/crm-intelligence'}>
+              <TrendingUp className="size-4 mr-2" />
+              CRM Intelligence
             </Button>
             <Button variant="ghost" size="sm" className="text-muted-foreground hover:text-white" onClick={() => window.location.href = '/icp'}>
               <Target className="size-4 mr-2" />
@@ -141,24 +142,7 @@ export default function Dashboard() {
             </p>
           </div>
           <div className="flex gap-3">
-            <Button
-              onClick={enrichLeads}
-              disabled={loading}
-              className="bg-indigo-600 hover:bg-indigo-500 text-white shadow-lg shadow-indigo-500/30 transition-all hover:scale-105 active:scale-95"
-              size="lg"
-            >
-              {loading ? (
-                <>
-                  <Sparkles className="size-4 mr-2 animate-spin" />
-                  Enriching...
-                </>
-              ) : (
-                <>
-                  <Sparkles className="size-4 mr-2" />
-                  Enrich Leads with AI
-                </>
-              )}
-            </Button>
+
             <Button variant="outline" onClick={exportCsv} disabled={!leads.length} className="border-white/10 hover:bg-white/5">
               <Download className="size-4 mr-2" />
               Export
